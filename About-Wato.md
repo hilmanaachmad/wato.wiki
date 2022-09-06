@@ -16,4 +16,5 @@
 | Phone Number   | Nomor Telepon Target        |  2 |
 
 
+![](https://wato.xyz/watosmalllogo.png)
 
